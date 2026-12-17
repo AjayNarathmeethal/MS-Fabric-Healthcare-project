@@ -75,7 +75,7 @@ The 30-day readmission flag identifies an inpatient encounter when the same pati
 ├── notebooks/
 │   ├── 01_ingest_and_curate.ipynb
 │   └── 02_build_analytics_mart.ipynb
-├── docs/                      # Optional architecture and result screenshots
+├── docs/                     
 ├── .gitignore
 ├── LICENSE
 └── README.md
@@ -91,6 +91,11 @@ The 30-day readmission flag identifies an inpatient encounter when the same pati
 6. Connect Power BI or the Fabric SQL analytics endpoint to the Gold tables to build reports.
 
 > **Note:** These notebooks use Fabric-specific services (`notebookutils`, Lakehouse tables, Spark, and Delta Lake). They are intended to run inside a configured Microsoft Fabric workspace, not as standalone local Python scripts.
+
+![Schema in MS Fabric](docs/Schema.png)
+
+![Dashboard](Dashboard.png)
+
 
 ## Incremental processing notes
 

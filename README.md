@@ -94,7 +94,7 @@ The 30-day readmission flag identifies an inpatient encounter when the same pati
 
 ![Schema in MS Fabric](docs/Schema.png)
 
-![Dashboard](Dashboard.png)
+![Dashboard](docs/Dashboard.png)
 
 
 ## Incremental processing notes
